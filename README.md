@@ -2,9 +2,12 @@
 
 ---
 
+**This version of InnoSetup is licensed for all (unlicensed), even for business use, and if you wish to support me - you're welcome.**<br>
+I asked them about possibility of changing or removing the license in forks/modifications:<br>
 https://github.com/Wilenty/issrc/blob/main/README.md<br>
 and I called them here:<br>
-https://github.com/Wilenty/issrc/issues/1
+https://github.com/Wilenty/issrc/issues/1<br>
+but they not willing to answer.
 
 ---
 
