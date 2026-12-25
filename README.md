@@ -1,0 +1,1 @@
+# World-Fastest-InnoSetup-Installer
